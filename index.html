@@ -273,8 +273,6 @@ body {
 }
 .card-cite-btn:hover { background: var(--primary); }
 .card-cite-btn.copied { background: #27ae60; }
-.share-btn { background: #0284c7; }
-.share-btn:hover { background: #0369a1; }
 .card-keywords {
   margin-top: 8px;
   display: flex;
@@ -656,7 +654,7 @@ body {
 </script>
 
 <script>
-const DATA_URL = 'articles_md/articles.json?v=20261105';
+const DATA_URL = 'articles_md/articles.json?v=20261228';
 let allArticles = [];
 let filteredArticles = [];
 
@@ -817,7 +815,6 @@ function render() {
       <div class="card-cite" onclick="event.stopPropagation()">
         <span class="card-cite-text">${getCiteText(a)}</span>
         <button class="card-cite-btn" onclick="copyCite(${i})">Copy</button>
-        <button class="card-cite-btn share-btn" onclick="shareArticle(${i})" title="一键分享本文 DOI 链接">分享</button>
         <a class="card-cite-btn" href="javascript:void(0)" onclick="downloadRIS(${i})" style="background:#27ae60;color:#fff;text-decoration:none;display:inline-block;padding:3px 10px;border-radius:4px;font-size:0.72rem">RIS</a>
         <a class="card-cite-btn" href="javascript:void(0)" onclick="downloadBibTeX(${i})" style="background:#9b59b6;color:#fff;text-decoration:none;display:inline-block;padding:3px 10px;border-radius:4px;font-size:0.72rem">BibTeX</a>
 
@@ -955,7 +952,7 @@ function fallbackCopy(text, btn) {
     showCopied(btn);
   } else if (btn) {
     btn.textContent = '复制失败';
-    setTimeout(() => { btn.textContent = '分享'; }, 2000);
+    setTimeout(() => { btn.textContent = 'Copy'; }, 2000);
   }
 }
 
@@ -968,24 +965,6 @@ function showCopied(btn, restoreText) {
   }, 1500);
 }
 
-/* ── Share DOI (一键分享 DOI 链接) ── */
-function shareArticle(idx) {
-  const a = filteredArticles[idx];
-  if (!a || !a.doi) return;
-  const doiUrl = `https://doi.org/${a.doi}`;
-  const title = (a.title || '').replace(/<[^>]+>/g, '');
-  const text = getCiteText(a);
-  const btn = event.target;
-  if (navigator.share) {
-    // 移动端/支持的系统：直接弹系统分享面板（微信等可直接转发）
-    navigator.share({ title, text, url: doiUrl }).catch(() => {});
-  } else if (navigator.clipboard && navigator.clipboard.writeText) {
-    // 桌面浏览器：复制 DOI 链接，粘贴即可分享
-    navigator.clipboard.writeText(doiUrl).then(() => showCopied(btn, '分享')).catch(() => fallbackCopy(doiUrl, btn));
-  } else {
-    fallbackCopy(doiUrl, btn);
-  }
-}
 
 /* ── Escape ── */
 function esc(s) {
