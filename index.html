@@ -53,7 +53,7 @@ body {
 }
 .header h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.3px; }
 .header p { font-size: 0.85rem; opacity: 0.8; font-weight: 400; }
-.header-links { display: flex; gap: 10px; }
+.header-links { display: flex; gap: 10px; flex-wrap: wrap; }
 .header-link {
   background: rgba(255,255,255,0.2);
   border: 1px solid rgba(255,255,255,0.35);
@@ -432,6 +432,7 @@ body {
   .header-links {
     display: flex;
     gap: 8px;
+    flex-wrap: wrap;
   }
   .header-link {
     font-size: 0.75rem;
@@ -560,7 +561,7 @@ body {
   .filter-select { width: 100%; }
   .card-head { flex-direction: column; }
   .badges { flex-shrink: 1; }
-  .header-links { display: flex; gap: 8px; }
+  .header-links { display: flex; gap: 8px; flex-wrap: wrap; }
   .header-link { font-size: 0.75rem; padding: 5px 12px; }
 }
 /* ── Back to Top ── */
@@ -615,9 +616,10 @@ body {
     </div>
     <div class="header-links">
       <a href="https://www.sciopen.com/journal/2226-4108" target="_blank" class="header-link">Home page</a>
-      <span class="header-link" style="opacity:0.6;cursor:default">Friendly Links:</span>
-      <a href="https://tupjournals.github.io/Energy_Materials_Devices/" target="_blank" class="header-link">EMD</a>
-      <a href="https://tupjournals.github.io/Friction/" target="_blank" class="header-link">Friction</a>
+      <div style="display:flex;gap:10px;width:100%;margin-top:4px">
+        <a href="https://tupjournals.github.io/Energy_Materials_Devices/" target="_blank" class="header-link">EMD</a>
+        <a href="https://tupjournals.github.io/Friction/" target="_blank" class="header-link">Friction</a>
+      </div>
       <a href="https://mc03.manuscriptcentral.com/jacer" target="_blank" class="header-link">Submission link</a>
     </div>
   </div>
