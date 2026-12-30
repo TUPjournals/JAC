@@ -1,5 +1,1282 @@
 [
   {
+    "doi": "10.26599/JAC.2026.9221416",
+    "title": "Ag2Te interfacial diffusion and phase transition induced built-in electric field evolution for synergistically enhanced thermoelectric performance of Bi2Te2.5Se0.5",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221416",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221416.pdf",
+    "authors": [
+      {
+        "name": "Shifang Ma",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Daming Du",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ming Lin",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Qi Luo",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jinzhao Guan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Shaoqiu Ke",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Cuncheng Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jian Yu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhiyuan Liu",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "thermoelectric (TE) materials",
+      "interfacial diffusion reaction",
+      "donor-like effect",
+      "built-in electric field"
+    ],
+    "abstract": "The n-type Bi2Te2.5Se0.5 alloys exhibit a severe donor-like effect during powder metallurgy fabrication, which gives rise to excess carrier concentration and degraded near-room-temperature thermoelectric (TE) performance. Suppressing the donor-like effect while preserving high carrier mobility remains a major bottleneck. Herein, Ag2Te/Bi2Te2.5Se0.5 composites are fabricated via mechanical alloying and spark plasma sintering (SPS). Owing to interfacial diffusion between superionic Ag2Te and the Bi2Te2.5Se0.5 matrix, some Ag atoms occupy dual crystallographic sites by substituting at Bi lattice sites and intercalating into van der Waals gaps, which suppresses the donor-like effect and lowers the carrier concentration. At the phase-transition point of Ag2Te (~420 K), reversal of the built-in electric field at the heterogeneous interface enables enhanced carrier mobility below the transition temperature. The total thermal conductivity reduction originates from both decreased carrier thermal conductivity and suppressed lattice thermal conductivity induced by multiscale defects. The 0.4 wt%Ag2Te/Bi2Te2.5Se0.5 composite (AT04) delivers a peak dimensionless figure of merit (ZT) of 1.23 at 410 K. At room temperature, the ZT of AT04 is 0.98, corresponding to an 80% enhancement relative to pristine Bi2Te2.5Se0.5 (ZT = 0.54). This work provides new mechanistic insights and an effective strategy for utilizing phase-transition-tunable heterointerfaces to boost the TE performance of Bi2Te3 and other TE materials.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "24 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221415",
+    "title": "Amorphous SiOC nanofibers: A multifunctional platform integrating electromagnetic wave transparency, thermal insulation, and mechanical resilience for extreme environments",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221415",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221415.pdf",
+    "authors": [
+      {
+        "name": "Yi Hou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Linghao Pan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Hui Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Fanqi Meng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yan Gao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yu Hua",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Mengyue Peng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Lixi Wang",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "amorphous SiOC nanofibers",
+      "electromagnetic wave transmission",
+      "thermal insulation",
+      "fire resistance",
+      "pollutant adsorption",
+      "multifunctional"
+    ],
+    "abstract": "Amorphous SiOC ceramics show promise for high-temperature electromagnetic wave (EMW) transmission owing to their light weight, low dielectric loss, and thermal/oxidation resistance. However, bulk SiOC suffers from inherent brittleness and poor designability, limiting applications on complex structural surfaces. Herein, flexible amorphous SiOC nanofiber membranes were fabricated by electrospinning by precisely regulating precursor-solution viscosity and conductivity to minimize defects and create free surfaces for stress release. The resulting three-dimensional nanofiber network endows the membranes with exceptional compressive resilience (retaining > 95% of the initial maximum stress after 500 cycles at 50% strain), ultralow thermal conductivity (−1·K−1), fire resistance (structural integrity maintained after 5 min of flame exposure), and excellent recyclability (negligible mass and adsorption-capacity loss after 10 pollutant adsorption–elimination cycles). Moreover, the amorphous SiOC phase yields an ultralow dielectric constant (ε' ≈ 1.0) and loss tangent (tan δ 99% EMW transparency across the entire X band. This transparency remains above 98% after cyclic compression and high-temperature treatment. These findings offer valuable insights into the design of multifunctional wave-transmitting materials for harsh environments.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "21 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221414",
+    "title": "Sintering strategies govern grain and domain evolution for enhanced piezoelectric response in KNN-based lead-free ceramics",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221414",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221414.pdf",
+    "authors": [
+      {
+        "name": "Fu Huang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wenfeng Yue",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jian Dai",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Huazhan Gui",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Konstantin Nefedev",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Atilla Evcin",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Gulmurza Abdurakhmanov",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Nisrin Alnaim",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Adil Alshoaibi",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Dawei Wang",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "potassium sodium niobate",
+      "sintering thermal history",
+      "grain growth",
+      "ferroelectric domains",
+      "piezoelectric response"
+    ],
+    "abstract": "Lead-free potassium sodium niobate (KNN)-based piezoceramics are highly sensitive to sintering conditions, yet the microstructural origin of this processing dependence remains unclear. Here, a fixed-composition 0.96K0.48Na0.52Nb0.96Sb0.04O3–0.04Bi0.5Na0.5ZrO3 (KNNS–BNZ) ceramic was used to isolate the effect of sintering thermal history by comparing conventional sintering (CS), prolonged conventional sintering (PCS), and two-step sintering (TSS). The piezoelectric coefficient (d33) varies markedly with thermal history: CS at 1120 °C for 2 h yields approximately 260 pC/N; extending the dwell to 16 h increases d33 to 426 pC/N; and TSS at 1200 °C for 10 min followed by 1100 °C for 7 h further increases d33 to 493 pC/N. Across these representative states, the mean grain size increases from 0.77 to 2.11 and then to 6.57 μm, accompanied by stronger diffraction-peak splitting, larger tetragonal distortion, and a transition from fragmented domains to extended stripe-domain configurations. Polarization measurements further reveal that the coarse-grained TSS specimen retains a larger fraction of the field-induced polarization after field removal, consistent with its more stable remanent state. These results establish a thermal-history-driven processing–structure–property relationship in which grain coarsening and domain reorganization are closely associated with enhanced polarization retention and macroscopic piezoelectric response. This processing–structure–property relationship provides a practical route for optimizing KNN-based ceramics at fixed composition.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "15 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221413",
+    "title": "Interfacial reactions and properties of tungsten–silicon nitride composites prepared by spark plasma sintering",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221413",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221413.pdf",
+    "authors": [
+      {
+        "name": "Yu Zhou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wensheng Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yunzhu Ma",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "silicon nitride (Si&lt;sub&gt;3&lt;/sub&gt;N&lt;sub&gt;4&lt;/sub&gt;)",
+      "tungsten",
+      "spark plasma sintering (SPS)",
+      "interfacial reactions",
+      "mechanical properties",
+      "thermal conductivity"
+    ],
+    "abstract": "Tungsten–silicon nitride (W/Si3N4) composite ceramics were prepared by spark plasma sintering (SPS) at 1650–1800 °C with W contents of 0 vol%–20 vol%. The effects of processing on interfacial reactions, microstructure, and properties were examined by X-ray diffraction (XRD), microscopy, and property measurements. W5Si3 was detected in the specimens sintered at 1650 and 1800 °C, while its peaks were not resolved at 1700–1750 °C. A change in local nitrogen transport during densification is proposed as a possible explanation for this temperature dependence. In the specimen containing 20 vol% W (WSN20) sintered at 1750 °C, atomic-resolution transmission electron microscopy (TEM) revealed a local W/Y2O3 contact. The two reported lattice spacings differed by approximately 1.29% in one dimension. This interfacial structure is considered alongside the measured mechanical properties and thermal conductivity. The observations identify a temperature-dependent phase response and an oxide-derived metal/ceramic interface for further investigation; the effects of local nitrogen pressure and interfacial bonding on bulk properties remain to be established.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "29 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221412",
+    "title": "A-site cation vacancy engineering in Co-free high-entropy perovskite anodes for high-rate and durable lithium-ion storage",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221412",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221412.pdf",
+    "authors": [
+      {
+        "name": "Aiqin Mao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Feilong Yin",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhengbing Wei",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Meiyi Pan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Shibiao Xu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Qianqian Hu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xuefeng Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhenxing Yin",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "high-entropy perovskite oxide",
+      "A-site cation vacancy",
+      "oxygen vacancy",
+      "reaction kinetics",
+      "lithium-ion battery"
+    ],
+    "abstract": "High-entropy perovskite oxides (HEPOs) have been positioned as promising candidates for lithium-ion battery anodes due to their entropy-driven structural robustness and compositional flexibility. However, their inherently low electronic conductivity severely limits practical application by impeding charge transfer and rate capability. Herein, we propose inactive A-site cation vacancy engineering for Co-free HEPOs, realized through precise stoichiometric tuning of Lax(Cr0.2Mn0.2Fe0.2Ni0.2Zn0.2)O3−δ. This approach generates La3+ vacancies without sacrificing the redox-active B-site cations, and the resulting charge imbalance is spontaneously compensated by two mechanisms, B-site valence changes and oxygen vacancy formation, thereby synergistically overcoming the conductivity and kinetics limitations. Combined experimental and theoretical investigations reveal that A-site La vacancies serve as favorable Li+ adsorption sites and fast ion diffusion channels, while the coexisting oxygen vacancies further optimize the electronic structure by enriching O 2p states near the Fermi level. Benefiting from these advantages, the optimized La0.8(Cr0.2Mn0.2Fe0.2Ni0.2Zn0.2)O3−δ electrode delivers 771.4 mAh·g−1 at 0.2 A·g−1 (150 cycles) and, more notably, achieves a robust high-rate longevity of 602.5 mAh·g−1 even after 400 cycles at 1 A·g−1 with a sustained upward capacity trend. This work establishes that engineering cation vacancies in perovskite-structured high-entropy oxides (HEOs) offers an effective and scalable strategy for high-rate and durable anode materials for energy storage applications.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "23 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221411",
+    "title": "Achieving room-temperature plasticity in TiO2 ceramics by flash processing",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Rapid Communication",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221411",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221411.pdf",
+    "authors": [
+      {
+        "name": "Xinghua Su",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhenyu Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xufei Fang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wenjun Lu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Mengyao Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Peng Zhao",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "room-temperature plasticity",
+      "flash processing",
+      "TiO&lt;sub&gt;2&lt;/sub&gt;",
+      "micropillar compression",
+      "stacking faults"
+    ],
+    "abstract": "Ceramics are indispensable materials for modern engineering and high-technology applications. However, the intrinsic brittleness at room temperature can cause catastrophic failure and severely limit their widespread application. Here, we report a flash processing (FP) method based on the coupling of electric and thermal fields to significantly improve the room-temperature plasticity of TiO2 ceramics with a large plastic compressive strain of 15.4% during micropillar compression. This large room-temperature plasticity is attributed to the proliferation of stacking faults and twin boundaries during the loading process, which may be assisted by the high concentration of oxygen vacancies introduced by the FP method. Our findings suggest that FP can be a simple and effective method for achieving improved room-temperature plasticity of ceramic materials through defect engineering.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "15 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221410",
+    "title": "Beyond thermodynamic stability: oxygen penetration kinetics and oxide-scale integrity jointly govern the oxidation resistance of medium-entropy carbides",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221410",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221410.pdf",
+    "authors": [
+      {
+        "name": "Chenyi Xie",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Huaming Miao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Weiran Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yanfei Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Duan Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Rongjun Liu",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "medium-entropy carbide",
+      "first-principles calculation",
+      "oxidation behavior",
+      "spark plasma sintering",
+      "phase stability"
+    ],
+    "abstract": "Selection of medium-entropy carbide ceramics has long relied on empirical trial and error and on thermodynamic criteria, yet whether such criteria can predict the oxidation resistance of a material has rarely been examined. Here, ten Ti/Zr/Hf/Nb/Ta-based ternary carbide systems were screened by thermodynamic calculations, and three candidates were selected and oxidized. (TiZrHf)C, although the least stable of the three in thermodynamic terms, shows the best oxidation resistance, owing to its large surface-to-interstitial energy difference (5.927 eV) and to the dense oxide scale it develops. (TiHfTa)C has the most negative formation energy, but its multiphase scale accumulates pores and cracks at high temperature, which disrupts the continuity and density of the scale, may ease oxygen transport into the substrate, and eventually causes pronounced structural degradation. (ZrHfTa)C fails catastrophically through short-circuit diffusion along through-thickness cracks that form early in oxidation. Oxidation resistance is therefore not determined by thermodynamic stability alone but by the interplay between oxygen penetration kinetics and the microstructure of the oxide scale. These results expose the limits of a single thermodynamic screening criterion and offer a combined framework for designing oxidation-resistant medium-entropy carbide ceramics.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "18 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221409",
+    "title": "K/Ce/Sm multiple-doped CaBi2Nb2O9 Aurivillius-type ceramics used for high-temperature piezoelectric ultrasonic transducer",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221409",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221409.pdf",
+    "authors": [
+      {
+        "name": "Chengxin Xu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Junnan Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Huajiang Zhou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jiageng Xu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhi Zhou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "He Qi",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jun Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yu Chen",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "CaBi&lt;sub&gt;2&lt;/sub&gt;Nb&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;9&lt;/sub&gt;",
+      "piezoelectric ceramics",
+      "ferroelectric domains",
+      "thermal depolarization",
+      "high-temperature ultrasonic transducer"
+    ],
+    "abstract": "Aurivillius-type CaBi2Nb2O9 (CBN) is attractive for high-temperature ultrasonic sensing owing to its high Curie temperature (TC ≈ 940 °C). However, its weak piezoelectric response and loss of polarization alignment during thermal exposure limit its practical performance. Herein, K/Ce/Sm (KCS) cosubstitution at the Ca site was employed to modify the lattice structure, electrical transport, and domain morphology of CBN ceramics. Cosubstitution reduced orthorhombic distortion while preserving the orthorhombic framework. The optimized CBN–KCS-12 ceramic exhibited a piezoelectric coefficient (d33) of 18 pC·N−1, a TC of approximately 933 °C, and a temperature-dependent direct current (DC) resistivity (ρdc) of 2.59×106 Ω·cm at 650 °C, approximately 18.5 times that of undoped CBN. The annealing temperature corresponding to 50% retention of the initial d33 increased from 600 to 850 °C, and CBN–KCS-12 retained approximately 44% of its initial d33 after annealing at 900 °C. Piezoresponse force microscopy revealed larger block-like regions in CBN–KCS-12 than the fine stripe-like patterns in undoped CBN, with block-like contrast also observed after annealing at 900 °C. The elastic modulus also increased from 30.1 to 33.8 GPa. Finally, a single-element ultrasonic transducer fabricated from CBN–KCS-12 produced clear pulse-echo signals from room temperature to 400 °C, achieving a signal-to-noise ratio above 36 dB and a −6 dB fractional bandwidth of approximately 42% at 400 °C. These results demonstrate the potential of multielement A-site cosubstitution for improving CBN ceramics for high-temperature ultrasonic applications.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "16 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221408",
+    "title": "Solvation structure-induced solvent-mediated growth of Li2O2 and uniform deposition of Li+ for high-performance lithium-oxygen batteries",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221408",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221408.pdf",
+    "authors": [
+      {
+        "name": "Daming Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Guiru Sun",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Sheng Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Siwen Deng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Lei Huang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ze Gao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jiajun Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Tong Wu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wei Lu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ming Feng",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "Li–O&lt;sub&gt;2&lt;/sub&gt; batteries",
+      "6-bromoxoindole (6-Br-Oxind)",
+      "solvation structure",
+      "solvent-mediated pathway",
+      "solid electrolyte interphase film"
+    ],
+    "abstract": "The practical application of Li–O2 batteries is limited by sluggish oxygen redox kinetics and dendritic Li growth. Here, we introduce 6-bromoxoindole (6-Br-Oxind) as a multifunctional electrolyte additive to regulate Li+ solvation, guide solution-mediated Li2O2 growth, and stabilize Li plating. After partial deprotonation, 6-Br-Oxind coordinates with Li+ to form 6-Br-Oxind···Li+ species that capture soluble O2−/LiO2 intermediates and promote their conversion into Li2O2 through a solution-mediated pathway. The same solvation structure weakens Li+–tetraethylene glycol dimethyl ether (TEGDME) coordination, lowers the Li+ desolvation barrier, and establishes a more uniform Li+ flux at the anode. Meanwhile, Br− released from 6-Br-Oxind and F− generated from bis(trifluoromethanesulfonyl)imide (TFSI−) decomposition form a LiBr@LiF-rich solid electrolyte interphase (SEI) that further suppresses dendritic Li deposition. As a result, Li–O2 batteries with 6-Br-Oxind show enhanced reversibility, a low overpotential of 0.81 V, and extended cycling stability, while Li||Li symmetric cells operate stably for 1300 h. This work demonstrates a solvation-structure strategy for coupling cathode reaction regulation with anode interphase stabilization in Li–O2 batteries.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "21 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221407",
+    "title": "Dielectric gene engineering in subwavelength-structured amorphous silicon oxycarbide ceramic aerogels for programmable electromagnetic wave absorption",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221407",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221407.pdf",
+    "authors": [
+      {
+        "name": "Yong Kong",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiaoqian Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jing Wei",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yihang Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiaodong Shen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Gaofeng Shao",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "SiOC ceramic",
+      "electromagnetic wave absorbers (EWAs)",
+      "aerogel microspheres",
+      "frequency tunable",
+      "dielectric gene"
+    ],
+    "abstract": "Amorphous ceramics, distinctively represented by silicon oxycarbide (SiOC), are promising electromagnetic wave absorbers (EWAs) owing to their low density and high-temperature stability. To enable programmable attenuation, we propose a dielectric gene engineering strategy, fabricating subwavelength-structured amorphous SiOC aerogels via wet spinning, sol–gel processing, supercritical drying, and subsequent thermal treatments. At the macroscopic level, the customized multiscale void network optimizes impedance matching, enhances multiple scattering and reflection, and effectively prolongs the propagation path of electromagnetic waves. At the microscale, intrinsic dielectric genes, including the conductive sp2 carbon phase, dielectric SiC nanocrystals, asymmetric SiOxC4−x tetrahedra, and the interfaces of these heterogeneous nanodomains, are established by manipulating carbothermal reduction and postoxidation thermal etching. This engineered structural evolution achieves optimal synergy among conduction loss from the carbon network, interfacial polarization at heterogeneous boundaries, and dipolar polarization induced by asymmetric tetrahedra. Consequently, driven by this macro-micro synergy, these amorphous ceramic aerogels achieve programmable and frequency-tunable absorption spanning the C, X, and Ku bands. They deliver minimum reflection losses of –57.87 dB at 5.36 GHz, –70.09 dB at 9.04 GHz, and –54.06 dB at 14.28 GHz. This work demonstrates that integrating subwavelength architectures with dielectric gene engineering provides a paradigm for designing lightweight and frequency-programmable ceramic absorbers.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "21 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221406",
+    "title": "Doping engineering in piezocatalysis: Mechanisms, strategies, and perspectives",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Review",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221406",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221406.pdf",
+    "authors": [
+      {
+        "name": "Xiaoli Xu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Huan Zhai",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jinqian Ma",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wanwan Cheng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Fanglin Shi",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Lingbo Xiao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Laishun Qin",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yanmin Jia",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Da Chen",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "doping engineering",
+      "piezocatalysis",
+      "crystal structure",
+      "carrier behavior",
+      "piezoelectric properties"
+    ],
+    "abstract": "Piezocatalysis has emerged as a promising strategy for harvesting mechanical energy and driving chemical reactions toward sustainable energy conversion, environmental remediation, and biomedical applications. However, the practical implementation of piezocatalytic systems remains constrained by insufficient piezoelectric polarization, inefficient charge separation, and limited interfacial reaction kinetics. Doping engineering provides an effective atomic-scale approach to overcome these limitations by simultaneously regulating crystal structures, defect chemistry, electronic configurations, and piezoelectric properties. In this review, we establish a comprehensive framework encompassing crystal-structure regulation (lattice distortion, bond length variation, and symmetry breaking), defect chemistry and carrier behavior (band-structure modulation, defect evolution, carrier concentration, and density-of-states regulation), and piezoelectric properties (polarization regulation and piezoelectric response enhancement) to elucidate the fundamental roles of dopants in piezocatalysis. The applications of doped piezocatalysts in environmental remediation, energy conversion, and biomedical fields are further reviewed. Finally, current challenges and future perspectives are proposed, focusing on rational dopant design, dynamic structure evolution, long-term stability, and scalable applications. This review provides mechanistic insights into doping-enabled piezocatalysis and offers guidance for the development of high-performance piezocatalytic materials for sustainable technologies.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "15 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221405",
+    "title": "Acid corrosion of high-entropy ceramics: Insights from an entropy-stabilized oxide model system",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221405",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221405.pdf",
+    "authors": [
+      {
+        "name": "Ying Zhao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ji-Xuan Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Guo-Jun Zhang",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "high-entropy ceramics (HECs)",
+      "entropy-stabilized oxide",
+      "aqueous corrosion",
+      "selective dissolution",
+      "phase constitution",
+      "hydrochloric acid"
+    ],
+    "abstract": "High-entropy engineering has emerged as a promising strategy for designing compositionally complex materials with enhanced structural stability. However, it remains unclear whether high-entropy structures intrinsically improve corrosion resistance. Herein, an entropy-stabilized rock-salt (MgCoNiCuZn)O high-entropy oxide (HEO) was selected as a model system and compared with a mechanically mixed oxide (MO) consisting of MgO, Co3O4, NiO, CuO, and ZnO mixed at equimolar metal-cation ratios. Despite having the same nominal cation composition, MO consists of independent oxide phases, whereas HEO forms a single-phase rock-salt solid solution. Hydrochloric acid immersion experiments reveal distinctly different corrosion pathways. MO undergoes pronounced elemental dissolution selectivity, with Mg-, Zn-, and Cu-containing phases preferentially removed, while Ni- and Co-containing phases are relatively retained. In contrast, HEO exhibits substantially reduced elemental dissolution selectivity, consistent with coupled multielement dissolution within the common lattice. Moreover, the corrosion response of HEO strongly depends on the acid concentration. HEO exhibits lower net mass loss than MO in 1 M HCl, whereas its degradation becomes substantially more severe in 6 M HCl and the net mass loss exceeds that of MO. Residual HEO retains the multielement rock-salt structure while developing interfacial stratification and localized Cu/Cl-containing corrosion-derived species. These results show that high-entropy solid-solution formation modifies corrosion pathways rather than universally enhancing corrosion resistance, highlighting the coupled roles of phase constitution, constituent chemistry, and environmental aggressiveness in designing corrosion-resistant chemical engineering ceramics.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "21 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221404",
+    "title": "Enhancement mechanism of high temperature stability for in situ oxide scale on high-entropy carbide coatings induced by rare earth elements",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221404",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221404.pdf",
+    "authors": [
+      {
+        "name": "Lingxiang Guo",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bing Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Tianyu Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Dou Hu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yang Xu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Laura Feldmann",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ralf Riedel",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jia Sun",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "high-entropy carbide (HEC)",
+      "rare earth (RE) element",
+      "coating",
+      "ablation resistance"
+    ],
+    "abstract": "For ultrahigh-temperature ceramic (UHTC) coatings used in aerospace thermal protection systems, enhancing the oxygen barrier capability and thermal stability of in situ oxide scale during ablation is crucial for stable service. Herein, a high-entropy design strategy is proposed to boost the compactness and phase stability of oxide scales by leveraging multicomponent synergistic effects. Three high-entropy carbide (HEC) coatings, (Hf–Zr–Ti–Sc–Y–Sm)C (HEC-Sm), (Hf–Zr–Ti–Sc–Y–Er)C (HEC-Er), and (Hf–Zr–Ti–Sc–Y–Lu)C (HEC-Lu), with better ablation resistance than ZrC, (Hf–Zr–Ti)C, and (Hf–Zr–Ti–Sc–Y)C coatings, were designed. HEC-Lu delivers optimal ablation resistance, featuring a linear ablation rate of (−0.178±0.012) μm·s−1, superior to HEC-Sm ((−0.111±0.032) μm·s−1) and HEC-Er ((−0.144±0.022) μm·s−1). This superior performance is correlated with higher Ti retention and stronger calculated Ti–O bonding, increasing Ti content in the oxide scale by 53.85% and 33.33% compared to HEC-Sm and HEC-Er, respectively, thereby inhibiting volatilization. Rare-earth (RE; Sm, Er, and Lu) incorporation can reduce the diffusion coefficients of Ti and O atoms in oxide scales by one order of magnitude at 2573 K compared with TiO2. Notably, Lu introduction yields a higher Mulliken population (0.279) for Ti–O bonds than Sm (0.268) and Er (0.274), which strengthens Ti–O bonds inside the oxide scale. This work presents a novel material selection scheme for anti-ablation coatings in extreme environments.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "29 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221403",
+    "title": "Electronic instability-driven phase separation enables grain-boundary toughening in high-entropy carbides",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221403",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221403.pdf",
+    "authors": [
+      {
+        "name": "Yimin Ouyang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Saidi Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wenqi Zhu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jincheng Wu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Tao Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Mengdong Ma",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bin Du",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "high-entropy carbide",
+      "high-pressure sintering",
+      "first-principles calculations",
+      "mechanical properties",
+      "toughening"
+    ],
+    "abstract": "High-entropy carbides (HECs) can exhibit enhanced phase stability, although elemental segregation and phase separation may occur under certain conditions. However, how intrinsic phase instability evolves under high pressure and how it can be exploited to regulate mechanical properties remain insufficiently understood. Here, (Hf(1−X)/4Zr(1−X)/4Nb(1−X)/4Ta(1−X)/4CoX)C (X = 0.140, 0.180, and 0.200) was investigated by combining first-principles calculations with high-pressure sintering. The decomposition Gibbs free energy remains negative from 0 to 6 GPa, indicating an intrinsic thermodynamic driving force for Co segregation. Electronic-structure analysis reveals that pressure amplifies the bonding asymmetry between the stable transition-metal–C framework and the comparatively weaker Co–C interactions, as evidenced by the opposite pressure-dependent changes in their integrated crystal orbital Hamiltonian population values. This bonding asymmetry is accompanied by local structural rearrangement, with the first Co–Co radial distribution function (RDF) peak shifting from 3.14 to 3.10 Å and increasing in intensity from 15.97 to 24.50. Experimentally, Co segregates into a ductile face-centered cubic (FCC) phase preferentially distributed along grain boundaries, accompanied by an increase in the low-angle grain boundary fraction from 20.2% to 37.9%, indicating a possible contribution to local strain accommodation. The resulting heterogeneous microstructure facilitates crack deflection and branching, leading to an increase in fracture toughness from 4.5±0.2 to 5.0±0.2 MPa·m1/2. These findings demonstrate that pressure-driven electronic instability can be exploited to transform intrinsic phase instability into beneficial microstructural heterogeneity, providing a new strategy for toughening high-entropy ceramics.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "15 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221402",
+    "title": "Synergistic regulation of electron and phonon transport in SrTiO3-based thermoelectric perovskites via entropy engineering of A-site cations",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221402",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221402.pdf",
+    "authors": [
+      {
+        "name": "Hui Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jianyun Cao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yifan Sun",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yu Tan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Liping Hao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jiyang Xie",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Guoliang Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yaming Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wanbiao Hu",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "thermoelectric materials",
+      "strontium titanate",
+      "entropy engineering",
+      "thermal conductivity"
+    ],
+    "abstract": "SrTiO3-based thermoelectric oxides are promising candidates for high-temperature energy conversion because of their low cost, environmental compatibility, and excellent thermal stability. However, their relatively low thermoelectric performance remains a key limitation to practical applications. In this work, a series of multicomponent A-site medium- and high-entropy perovskite oxides, (Sr1/2Ba1/4Ca1/4)1−x(La1/3Nd1/3Sm1/3)xTiO3 (SBC-REx; x = 0.08–0.18), were developed to simultaneously regulate electron and phonon transport. All samples maintain a cubic SrTiO3 perovskite phase with Pm 3¯m symmetry and a homogeneous elemental distribution. The doping of La3+, Nd3+, and Sm3+ electron donors modulates the electron carrier concentration, thereby increasing electrical conductivity while preserving moderate carrier mobility and effective mass, leading to an enhanced power factor at x = 0.14. Meanwhile, entropy engineering via the coincorporation of multielement rare earth cations at the A-site induces chemical disorder, local lattice distortion and strain fields, which suppress grain growth and intensify phonon scattering, leading to reduced lattice thermal conductivity. Consequently, the optimized SBC-RE0.14 sample achieves a power factor of 1.24 mW·m−1·K−2 and thermal conductivity of 3.08 W·m−1·K−1, reaching a maximum thermoelectric figure of merit (ZT) of 0.31 at 773 K. This work demonstrates that A-site entropy engineering offers an effective strategy to balance electron and phonon transport in SrTiO3-based oxide thermoelectrics.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "21 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221401",
+    "title": "Ultrahigh strain in BF–BT ceramics via synergistic optimization of defect dipoles and electric field gradient",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221401",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221401.pdf",
+    "authors": [
+      {
+        "name": "Huangtao Wu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhibo Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jinbo Zhao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhen Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Hongyu Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Linzhuang Xing",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhimin Li",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "piezoelectric ceramic",
+      "strain",
+      "defect dipole",
+      "electric field gradient",
+      "bending deformation"
+    ],
+    "abstract": "The development of high-performance lead-free piezoelectric ceramics is critical for advancing precision actuation equipment while mitigating the environmental toxicity associated with lead-based materials. Herein, a synergistic strategy combining defect dipoles with an electric field gradient was proposed to improve the strain characteristics of BiFeO3–BaTiO3 (BF–BT) ceramics. Through the introduction of the component KTaO3 (KT), it is found that defect dipoles [( FeTi'– VO⋅⋅)• and ( MnTi″– VO⋅⋅)×] and relaxor characteristics are mediated and that a unique domain structure is also created in the BF–BT–0.015KT ceramic, in which island domains are surrounded by stripe domains, showing a fast response to an external field. Moreover, reducing the sample thickness (t) enables a significant increase in the electric field gradient at electrode edges, thereby enhancing the macroscopic strain induced by bending deformation. Finite element analysis results indicate that the electric field gradient at the electrode edge in thin samples is greater than that in thick samples by approximately one order of magnitude. Accordingly, an ultrahigh strain of 1.13%, a high Curie temperature (Tc) of 374 °C, excellent cyclic stability (4×105 cycles, degrades by 7.9%), and good thermostability (25–150 °C, varies by 8.3%) are simultaneously achieved in the BF–BT–0.015KT ceramic with a thickness of 0.15 mm and an electrode radius (r) of 4 mm. The findings provide a novel perspective for understanding bending deformation and identify a promising material for developing high-performance lead-free piezoelectric bending actuators.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "24 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
+    "doi": "10.26599/JAC.2026.9221400",
+    "title": "Large terahertz Faraday rotation in high-entropy M-type hexaferrites",
+    "year": 2026,
+    "volume": "15",
+    "issue": "12",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221400",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221400.pdf",
+    "authors": [
+      {
+        "name": "Zimeng Hu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Hengchang Nie",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bin Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Gavin B. G. Stenning",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Genshui Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Haixue Yan",
+        "email": "",
+        "institution": ""
+      }
+    ],
+    "keywords": [
+      "high entropy",
+      "M-type hexaferrites",
+      "terahertz (THz) spectroscopy",
+      "Faraday rotation"
+    ],
+    "abstract": "Magneto-optical materials exhibiting strong Faraday rotation are essential for advanced non-reciprocal photonic and electronic devices. Beyond conventional doping, high-entropy design offers a novel paradigm for engineering functional properties by introducing atomic-scale configurational disorder. Here, high-entropy M-type hexaferrite (Ca0.2Sr0.2Ba0.2Pb0.2La0.2)Fe12O19 (HEM) ceramics were prepared and characterized systematically. While retaining the hexagonal structure (P63/mmc), HEM displays significantly enhanced room-temperature magnetic properties (Ms ≈ 53.5 emu/g) and a giant Faraday rotation angle (~105°/mm) at 0.2 THz. Raman spectroscopy reveals that the elemental high entropy at the Me-site modifies the local Fe–O bonding, especially strengthening the Fe–O stretching at the 2b site, which may contribute to the enhanced Fe3+–O2−–Fe3+ superexchange interactions. Meanwhile, the refined domain structures may be associated with a higher domain wall density and are consistent with the enhanced magnetization under an applied magnetic field. These two contributions synergistically support the simultaneous enhancement of magnetic and magneto-optical responses. This work establishes high-entropy design as a powerful strategy for tailoring the magnetic properties and Faraday effect of M-type hexaferrites, paving the way for further innovations in advanced ferromagnetic materials.",
+    "research_area": "",
+    "research_area_zh": "",
+    "received": "",
+    "revised": "",
+    "accepted": "",
+    "published": "15 December 2026",
+    "views": "",
+    "downloads": "",
+    "citations_crossref": "",
+    "citations_wos": "",
+    "citations_scopus": "",
+    "citations_csdb": "",
+    "altmetric": "",
+    "corresponding_author": "",
+    "corresponding_email": "",
+    "corresponding_authors": "",
+    "corresponding_emails": "",
+    "funding": "",
+    "institutions": ""
+  },
+  {
     "doi": "10.26599/JAC.2026.9221381",
     "title": "Artificial core–shell cofired architectures for high-performance microwave dielectric ceramics",
     "year": 2026,
